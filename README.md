@@ -65,15 +65,6 @@ Health-services company in Almaty (IV drips, injections, procedures). I work acr
 
 <img src="./assets/sec-projects.svg?v=1" width="100%" alt="Projects" />
 
-### KT Magistratura · exam-prep platform &nbsp;<a href="https://kt-magistratura.web.app"><img src="https://img.shields.io/badge/live-kt--magistratura.web.app-39FF88?style=flat-square&labelColor=0B0418" /></a>
-
-Trainer for the Kazakhstan master's entrance exam (КТ, track M094). Kazakh / Russian UI, built to the official НЦТ 2024 test specs.
-
-- **English** — 1,494 grammar questions in 17 topics, 20 reading texts (175 questions), 10-day plan.
-- **Algorithms & Data Structures** — 31 lessons in 10 modules, 405 exam questions in 21 topics.
-- **Databases** — 21 lessons in 9 modules, 382 exam questions incl. SQL-code and multi-answer items.
-- Accounts with cross-device progress sync, mock exams, leaderboards, idea voting, referral links. React + Firebase.
-
 ### DiplomaFlow · thesis management platform
 <img src="https://img.shields.io/badge/capstone-IITU_(МУИТ)-F5E900?style=flat-square&labelColor=0B0418" />
 
