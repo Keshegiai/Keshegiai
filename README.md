@@ -95,7 +95,7 @@ Health-services company in Almaty (IV drips, injections, procedures). I work acr
 <img src="./assets/sec-connect.svg?v=3" width="100%" alt="Connect" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aidyn-almassov-938463316"><img src="https://img.shields.io/badge/LinkedIn-aidyn--almassov-00F0FF?style=for-the-badge&labelColor=0B0418" /></a>&nbsp;<a href="https://github.com/Keshegiai"><img src="https://img.shields.io/badge/GitHub-Keshegiai-FF2A6D?style=for-the-badge&logo=github&logoColor=FF2A6D&labelColor=0B0418" /></a>&nbsp;<a href="https://kt-magistratura.web.app"><img src="https://img.shields.io/badge/Project-KT_Magistratura-39FF88?style=for-the-badge&labelColor=0B0418" /></a>
+  <a href="https://www.linkedin.com/in/aidyn-almassov-938463316"><img src="https://img.shields.io/badge/LinkedIn-aidyn--almassov-00F0FF?style=for-the-badge&labelColor=0B0418" /></a>&nbsp;<a href="https://github.com/Keshegiai"><img src="https://img.shields.io/badge/GitHub-Keshegiai-FF2A6D?style=for-the-badge&logo=github&logoColor=FF2A6D&labelColor=0B0418" /></a>&nbsp;
 </p>
 
 <img src="./assets/footer.svg" width="100%" alt="" />
